@@ -3,6 +3,41 @@ version: 1.0
 main: com.anka.essentials.AnkaEssentials
 api-version: '1.20'
 commands:
-  fly:
-    description: Uçuş modunu açar veya kapatır.
-    permission: anka.fly
+  fly: {permission: anka.fly}
+  heal: {permission: anka.heal}
+  feed: {permission: anka.feed}
+  gm: {permission: anka.gm}
+  god: {permission: anka.god}
+  repair: {permission: anka.repair}
+  clear: {permission: anka.clear}
+  speed: {permission: anka.speed}
+  setspawn: {permission: anka.setspawn}
+  spawn: {}
+  tpa: {}
+  tpaccept: {}
+  tpdeny: {}
+  back: {permission: anka.back}
+  msg: {aliases: [m, tell, w]}
+  r: {aliases: [reply]}
+  broadcast: {aliases: [bc, duyuru], permission: anka.broadcast}
+  invsee: {permission: anka.invsee}
+  enderchest: {aliases: [ec], permission: anka.enderchest}
+  setwarp: {permission: anka.setwarp}
+  delwarp: {permission: anka.delwarp}
+  warp: {aliases: [warps]}
+  sethome: {}
+  delhome: {}
+  home: {aliases: [homes]}
+  money: {aliases: [bal, balance, para]}
+  pay: {}
+  eco: {permission: anka.eco}
+  chatclear: {aliases: [cc], permission: anka.chatclear}
+  chatlock: {permission: anka.chatlock}
+  day: {permission: anka.time}
+  night: {permission: anka.time}
+  sun: {permission: anka.weather}
+  rain: {permission: anka.weather}
+  workbench: {aliases: [wb, craft], permission: anka.workbench}
+  trash: {aliases: [cop]}
+  hat: {permission: anka.hat}
+  vanish: {aliases: [v], permission: anka.vanish}
