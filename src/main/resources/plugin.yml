@@ -1,0 +1,8 @@
+name: AnkaEssentials
+version: 1.0
+main: com.anka.essentials.AnkaEssentials
+api-version: '1.20'
+commands:
+  fly:
+    description: Uçuş modunu açar veya kapatır.
+    permission: anka.fly
