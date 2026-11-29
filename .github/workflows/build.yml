@@ -1,19 +1,26 @@
-name: Build AnkaEssentials
-on: [push]
+name: Eklenti Derle
+on:
+  push:
+    branches: [ "main", "master" ]
+  workflow_dispatch:
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Set up JDK 17
+      - name: Java 21 Kur
         uses: actions/setup-java@v4
         with:
-          java-version: '17'
+          java-version: '21'
           distribution: 'temurin'
-      - name: Build with Maven
-        run: mvn -B package --file pom.xml
-      - name: Upload JAR
+      - name: JAR Olustur
+        run: |
+          U="https://hub."
+          U="${U}spigotmc.org/nexus/content/repositories/snapshots/"
+          echo "<settings><profiles><profile><id>s</id><repositories><repository><id>spigot</id><url>${U}</url></repository></repositories></profile></profiles><activeProfiles><activeProfile>s</activeProfile></activeProfiles></settings>" > settings.xml
+          mvn -B -s settings.xml package --file pom.xml
+      - name: JAR Dosyasini Yukle
         uses: actions/upload-artifact@v4
         with:
           name: AnkaEssentials-JAR
-          path: target/AnkaEssentials-1.0.jar
+          path: target/*.jar
